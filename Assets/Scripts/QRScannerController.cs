@@ -24,13 +24,13 @@ public class QRScannerController : MonoBehaviour
     private void Awake()
     {
         // Inicializamos el lector restringido a QR y con rotación automática
-        barcodeReader = new BarcodeReader
+        barcodeReader = new BarcodeReader // nuevo lector de códigos
         {
             AutoRotate = true,
             Options = new DecodingOptions
             {
                 TryHarder = false,
-                PossibleFormats = new[] { BarcodeFormat.QR_CODE }
+                PossibleFormats = new[] { BarcodeFormat.QR_CODE } // con ésta línea, acpeta códigos QR
             }
         };
     }
@@ -61,7 +61,7 @@ public class QRScannerController : MonoBehaviour
             return;
 
         // El bloque 'using' garantiza que image.Dispose() se ejecute siempre
-        using (image)
+        using (image) // Este método using asegura que el image.Dispose() se ejecute siempre
         {
             ProcessImage(image);
         }
