@@ -1,0 +1,88 @@
+{
+  "piezas": [
+    {
+      "numeroSerie": "ALT-BOSCH-0986",
+      "nombre": "Alternador Bosch 14V 140A",
+      "modeloVehiculo": "Seat León / Volkswagen Golf VII 2.0 TDI",
+      "descripcion": "Alternador trifásico con polea libre integrada y regulador multifunción. Comprobado en banco de pruebas con carga estable a 14.2V.",
+      "manipulacion": "Sujetar siempre por la carcasa metálica exterior. Evitar golpes en la polea libre y no apoyar sobre el conector del regulador trasero.",
+      "limpieza": "Limpiar la carcasa exterior con aire comprimido seco y desengrasante dieléctrico. No aplicar agua a presión ni sumergir el bobinado.",
+      "ubicacion": "Nave 1 - Pasillo B - Estantería 4 - Nivel 2",
+      "peligrosidad": false,
+      "rutaImagen": "imagenes/alt_bosch_0986.png",
+      "urlVideo": "https://desguacesjuanito.local/videos/desmontaje_alternador.mp4"
+    },
+    {
+      "numeroSerie": "ALT-BOSCH-0986",
+      "nombre": "Alternador Bosch 14V 140A",
+      "modeloVehiculo": "Seat León / Volkswagen Golf VII 2.0 TDI",
+      "descripcion": "Alternador trifásico con polea libre integrada y regulador multifunción. Comprobado en banco de pruebas con carga estable a 14.2V.",
+      "manipulacion": "Sujetar siempre por la carcasa metálica exterior. Evitar golpes en la polea libre y no apoyar sobre el conector del regulador trasero.",
+      "limpieza": "Limpiar la carcasa exterior con aire comprimido seco y desengrasante dieléctrico. No aplicar agua a presión ni sumergir el bobinado.",
+      "ubicacion": "Nave 1 - Pasillo B - Estantería 4 - Nivel 2",
+      "peligrosidad": false,
+      "rutaImagen": "imagenes/alt_bosch_0986.png",
+      "urlVideo": "https://desguacesjuanito.local/videos/desmontaje_alternador.mp4"
+    },
+    {
+      "numeroSerie": "BAT-HV-PRI401",
+      "nombre": "Módulo Batería Alta Tensión NiMH",
+      "modeloVehiculo": "Toyota Prius / Auris Hybrid (3ª Gen)",
+      "descripcion": "Módulo de tracción híbrida de 7.2V nominales perteneciente a paquete de alta tensión. Estado de salud (SOH) verificado al 84%.",
+      "manipulacion": "PELIGRO DE ALTA TENSIÓN. Uso obligatorio de guantes dieléctricos Clase 0 (1000V) y herramientas aisladas. Verificar ausencia de tensión antes de manipular bornes.",
+      "limpieza": "Retirar polvo superficial exclusivamente con paño de microfibra seco antiestático. Prohibido el uso de líquidos conductores o cepillos metálicos.",
+      "ubicacion": "Zona Aislada Seguridad - Armario Ignífugo 1 - Bandeja 3",
+      "peligrosidad": true,
+      "rutaImagen": "imagenes/bat_hv_pri401.png",
+      "urlVideo": "https://desguacesjuanito.local/videos/protocolo_alta_tension.mp4"
+    },
+    {
+      "numeroSerie": "ECU-CONT-5WP4",
+      "nombre": "Centralita Motor ECU Continental SIMOS",
+      "modeloVehiculo": "Audi A3 / Skoda Octavia 1.6 TDI",
+      "descripcion": "Unidad de control electrónico de gestión de inyección diésel. Pinout intacto sin signos de humedad ni corrosión en la placa.",
+      "manipulacion": "Manipular con pulsera antiestática (ESD). No tocar directamente los pines de los conectores multipin para evitar descargas electrostáticas.",
+      "limpieza": "Aplicar limpiador de contactos electrónicos de residuo cero sobre los conectores y dejar evaporar 5 minutos antes de embolsar en bolsa antiestática.",
+      "ubicacion": "Nave 2 - Sala Climatizada Electrónica - Cajón E12",
+      "peligrosidad": false,
+      "rutaImagen": "imagenes/ecu_cont_5wp4.png",
+      "urlVideo": "https://desguacesjuanito.local/videos/extraccion_ecu.mp4"
+    },
+    {
+      "numeroSerie": "AIR-TRW-8821",
+      "nombre": "Módulo Airbag Volante Conductor",
+      "modeloVehiculo": "Renault Mégane IV / Kadjar",
+      "descripcion": "Módulo pirotécnico de airbag frontal de doble etapa con conector amarillo de seguridad intacto.",
+      "manipulacion": "MATERIAL PIROTÉCNICO. Almacenar y transportar siempre con la tapa metálica hacia arriba. Mantener alejado de fuentes de calor y electricidad estática.",
+      "limpieza": "Limpiar únicamente la cubierta plástica exterior con paño ligeramente humedecido en jabón neutro. No aplicar disolventes sobre el detonador trasero.",
+      "ubicacion": "Búnker Pirotecnia - Estantería P2 - Nivel 1",
+      "peligrosidad": true,
+      "rutaImagen": "imagenes/air_trw_8821.png",
+      "urlVideo": "https://desguacesjuanito.local/videos/seguridad_airbags.mp4"
+    },
+    {
+      "numeroSerie": "FAR-VAL-7734",
+      "nombre": "Faro Delantero Izquierdo Full LED",
+      "modeloVehiculo": "Peugeot 308 (T9) Restyling",
+      "descripcion": "Óptica delantera izquierda completa con módulos de potencia LED incluidos y patillas de anclaje superiores en perfecto estado.",
+      "manipulacion": "Sujetar por el cuerpo trasero de polipropileno. No presionar el policarbonato frontal ni apoyar el faro boca abajo para evitar microarañazos.",
+      "limpieza": "Pulverizar limpiacristales sin amoniaco y secar con bayeta de microfibra limpia en movimientos rectos. Revisar sellado de tapas traseras.",
+      "ubicacion": "Nave 1 - Pasillo A - Estantería 1 - Nivel 3",
+      "peligrosidad": false,
+      "rutaImagen": "imagenes/far_val_7734.png",
+      "urlVideo": "https://desguacesjuanito.local/videos/comprobacion_faro_led.mp4"
+    },
+    {
+      "numeroSerie": "CMP-DEN-4472",
+      "nombre": "Compresor Aire Acondicionado Denso",
+      "modeloVehiculo": "Ford Focus Mk3 / C-Max 1.5 TDCi",
+      "descripcion": "Compresor de climatización con embrague electromagnético para gas refrigerante R134a / R1234yf. Aceite PAG drenado.",
+      "manipulacion": "Mantener colocados los tapones herméticos en las bocas de aspiración y descarga para evitar entrada de humedad al circuito interno. Usar guantes nitrilo.",
+      "limpieza": "Desengrasar exteriormente con limpiador biodegradable evitando que penetre producto por los racores de conexión o el eje del embrague.",
+      "ubicacion": "Nave 1 - Pasillo C - Estantería 2 - Nivel 1",
+      "peligrosidad": true,
+      "rutaImagen": "imagenes/cmp_den_4472.png",
+      "urlVideo": "https://desguacesjuanito.local/videos/sellado_compresor_ac.mp4"
+    }
+  ]
+}
