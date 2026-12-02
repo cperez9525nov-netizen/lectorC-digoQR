@@ -32,6 +32,14 @@ public class QRGenerator : MonoBehaviour
             numeroSerie == "." || numeroSerie == ".." ||
             numeroSerie.EndsWith(".") || numeroSerie.EndsWith(" "))
             throw new System.ArgumentException("El número de serie no es válido como nombre de archivo.", nameof(numeroSerie));
+        
+        // Comprobamos aquí si existe el archivo o no
+        string rutaDelArchivo = Path.Combine(CarpetaSalida, $"{numeroSerie}.png");
+        if (File.Exists(rutaDelArchivo))
+        {
+            Debug.LogWarning("El archivo ya existe: {rutaDelArchivo}");
+        }
+        
         Texture2D tex = GenerarTexturaQR(numeroSerie);
         try
         {
